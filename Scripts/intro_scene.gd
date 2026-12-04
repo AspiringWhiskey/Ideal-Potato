@@ -32,7 +32,6 @@ var music_player: AudioStreamPlayer
 
 func _ready() -> void:
 	music_player = AudioStreamPlayer.new()
-	music_player.volume_db = -8.0
 	add_child(music_player)
 	music_player.finished.connect(music_player.play)
 	next_button.pressed.connect(_on_next_pressed)
@@ -40,6 +39,7 @@ func _ready() -> void:
 
 func show_slide(index: int) -> void:
 	var target_bgm: AudioStream = EARLY_BGM if index < 2 else DRAMATIC_BGM
+	music_player.volume_db = -6.0 if index < 2 else 0.0
 	if music_player.stream != target_bgm:
 		music_player.stream = target_bgm
 		music_player.play()
@@ -64,9 +64,9 @@ func _on_next_pressed() -> void:
 		return
 		
 	if current_slide >= 1:
-		GameManager.play_sfx(DRAMATIC_NEXT_SFX)
+		GameManager.play_sfx(DRAMATIC_NEXT_SFX, -6.0)
 	else:
-		GameManager.play_sfx(BUTTON_SFX)
+		GameManager.play_sfx(BUTTON_SFX, -12.0)
 
 	current_slide += 1
 	if current_slide < slide_texts.size():

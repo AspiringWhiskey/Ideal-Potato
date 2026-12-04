@@ -22,7 +22,7 @@ func _physics_process(delta):
 	
 	if Input.is_action_just_pressed("ui_up") and is_on_floor():
 		velocity.y = JUMP_VELOCITY
-		GameManager.play_sfx(BOING_SFX)
+		GameManager.play_sfx(BOING_SFX, -4.0)
 		apply_squash_and_stretch(0.75, 1.3, 0.2)
 	
 	var direction = Input.get_axis("ui_left", "ui_right")
@@ -38,7 +38,7 @@ func _physics_process(delta):
 	move_and_slide()
 	
 	if was_in_air and is_on_floor():
-		GameManager.play_sfx(SQUISH_SFX)
+		GameManager.play_sfx(SQUISH_SFX, -6.0)
 		apply_squash_and_stretch(1.35, 0.75, 0.18)
 	was_in_air = !is_on_floor()
 

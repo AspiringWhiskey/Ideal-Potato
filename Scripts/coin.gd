@@ -20,6 +20,6 @@ const COIN_SFX = preload("res://Assets/coin.mp3")
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("Potato"):
-		GameManager.play_sfx(COIN_SFX)
+		GameManager.play_sfx(COIN_SFX, -5.0)
 		GameManager.add_coin(value)
 		queue_free()

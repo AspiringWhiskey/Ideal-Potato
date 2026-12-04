@@ -17,11 +17,12 @@ var win_player: AudioStreamPlayer
 func _ready() -> void:
 	bgm_player = AudioStreamPlayer.new()
 	bgm_player.stream = BGM
-	bgm_player.volume_db = -8.0
+	bgm_player.volume_db = -10.0
 	add_child(bgm_player)
 	bgm_player.finished.connect(bgm_player.play)
 	win_player = AudioStreamPlayer.new()
 	win_player.stream = WIN_MUSIC
+	win_player.volume_db = -4.0
 	add_child(win_player)
 	win_player.finished.connect(win_player.play)
 
@@ -42,9 +43,10 @@ func stop_win_music() -> void:
 	if win_player.playing:
 		win_player.stop()
 
-func play_sfx(stream: AudioStream) -> void:
+func play_sfx(stream: AudioStream, volume_db: float = 0.0) -> void:
 	var sfx := AudioStreamPlayer.new()
 	sfx.stream = stream
+	sfx.volume_db = volume_db
 	add_child(sfx)
 	sfx.finished.connect(sfx.queue_free)
 	sfx.play()
@@ -54,7 +56,7 @@ func add_coin(amount: int = 1) -> void:
 	coins_updated.emit(coins)
 
 func lose_heart(amount: int = 1) -> void:
-	play_sfx(DEATH_SFX)
+	play_sfx(DEATH_SFX, -2.0)
 	hearts = max(hearts - amount, 0)
 	hearts_updated.emit(hearts)
 	
