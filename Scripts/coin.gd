@@ -16,7 +16,10 @@ func _process(delta: float) -> void:
 	time_passed += delta * bob_speed
 	sprite.position.y = sin(time_passed) * bob_height
 
+const COIN_SFX = preload("res://Assets/coin.mp3")
+
 func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("Potato"):
+		GameManager.play_sfx(COIN_SFX)
 		GameManager.add_coin(value)
 		queue_free()
