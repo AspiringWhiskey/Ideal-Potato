@@ -14,4 +14,9 @@ Mr Potatoe gets dug up by Farmer Joe and taken to a chip factory (he thought it 
 - Daniel
 - Jakob
 
+## Asset Credits
+- Sound effects from www.myinstants.com
+- Background music from opengameart.org
+- All other assets created by us
+
 Built with Godot.
