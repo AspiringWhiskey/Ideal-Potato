@@ -58,7 +58,7 @@ position = Vector2(8153, -487)
 
 [node name="Flagpole" parent="Flagpole" unique_id=902042725 instance=ExtResource("6_4ve4b")]
 position = Vector2(11515, 254)
-next_level = "uid://bd22rwk3vvuet"
+next_level = "res://Scenes/level_04.tscn"
 
 [node name="HeartsHUD" parent="." unique_id=466342885 instance=ExtResource("7_ckw4o")]
 
