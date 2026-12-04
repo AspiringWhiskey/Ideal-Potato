@@ -39,7 +39,7 @@ func _ready() -> void:
 	show_slide(current_slide)
 
 func show_slide(index: int) -> void:
-	var target_bgm := EARLY_BGM if index < 2 else DRAMATIC_BGM
+	var target_bgm: AudioStream = EARLY_BGM if index < 2 else DRAMATIC_BGM
 	if music_player.stream != target_bgm:
 		music_player.stream = target_bgm
 		music_player.play()
