@@ -21,14 +21,28 @@ extends Control
 @onready var dialogue_label: Label = $PanelContainer/MarginContainer/DialogueLabel
 @onready var next_button: BaseButton = $NextButton
 
+const EARLY_BGM = preload("res://Assets/early scene background music.mp3")
+const DRAMATIC_BGM = preload("res://Assets/dramatic scenes background music.ogg")
+const BUTTON_SFX = preload("res://Assets/button.mp3")
+const DRAMATIC_NEXT_SFX = preload("res://Assets/dramatic next button.mp3")
+
 var current_slide: int = 0
 var typing_tween: Tween
+var music_player: AudioStreamPlayer
 
 func _ready() -> void:
+	music_player = AudioStreamPlayer.new()
+	music_player.volume_db = -8.0
+	add_child(music_player)
+	music_player.finished.connect(music_player.play)
 	next_button.pressed.connect(_on_next_pressed)
 	show_slide(current_slide)
 
 func show_slide(index: int) -> void:
+	var target_bgm := EARLY_BGM if index < 2 else DRAMATIC_BGM
+	if music_player.stream != target_bgm:
+		music_player.stream = target_bgm
+		music_player.play()
 	if index < slide_images.size() and slide_images[index] != null:
 		cutscene_image.texture = slide_images[index]
 	
@@ -49,6 +63,11 @@ func _on_next_pressed() -> void:
 		dialogue_label.visible_ratio = 1.0
 		return
 		
+	if current_slide >= 1:
+		GameManager.play_sfx(DRAMATIC_NEXT_SFX)
+	else:
+		GameManager.play_sfx(BUTTON_SFX)
+
 	current_slide += 1
 	if current_slide < slide_texts.size():
 		show_slide(current_slide)
