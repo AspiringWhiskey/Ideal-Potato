@@ -8,6 +8,24 @@ var max_hearts: int = 3
 var hearts: int = 3
 
 const DEATH_SFX = preload("res://Assets/death.mp3")
+const BGM = preload("res://Assets/background music.ogg")
+
+var bgm_player: AudioStreamPlayer
+
+func _ready() -> void:
+	bgm_player = AudioStreamPlayer.new()
+	bgm_player.stream = BGM
+	bgm_player.volume_db = -8.0
+	add_child(bgm_player)
+	bgm_player.finished.connect(bgm_player.play)
+
+func start_bgm() -> void:
+	if not bgm_player.playing:
+		bgm_player.play()
+
+func stop_bgm() -> void:
+	if bgm_player.playing:
+		bgm_player.stop()
 
 func play_sfx(stream: AudioStream) -> void:
 	var sfx := AudioStreamPlayer.new()

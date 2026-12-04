@@ -13,6 +13,7 @@ var squash_tween: Tween
 
 func _ready() -> void:
 	add_to_group("Potato")
+	GameManager.start_bgm()
 
 func _physics_process(delta):
 	
