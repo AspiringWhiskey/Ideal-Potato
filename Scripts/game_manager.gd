@@ -9,8 +9,10 @@ var hearts: int = 3
 
 const DEATH_SFX = preload("res://Assets/death.mp3")
 const BGM = preload("res://Assets/background music.ogg")
+const WIN_MUSIC = preload("res://Assets/win music.mp3")
 
 var bgm_player: AudioStreamPlayer
+var win_player: AudioStreamPlayer
 
 func _ready() -> void:
 	bgm_player = AudioStreamPlayer.new()
@@ -18,6 +20,10 @@ func _ready() -> void:
 	bgm_player.volume_db = -8.0
 	add_child(bgm_player)
 	bgm_player.finished.connect(bgm_player.play)
+	win_player = AudioStreamPlayer.new()
+	win_player.stream = WIN_MUSIC
+	add_child(win_player)
+	win_player.finished.connect(win_player.play)
 
 func start_bgm() -> void:
 	if not bgm_player.playing:
@@ -26,6 +32,15 @@ func start_bgm() -> void:
 func stop_bgm() -> void:
 	if bgm_player.playing:
 		bgm_player.stop()
+
+func start_win_music() -> void:
+	stop_bgm()
+	if not win_player.playing:
+		win_player.play()
+
+func stop_win_music() -> void:
+	if win_player.playing:
+		win_player.stop()
 
 func play_sfx(stream: AudioStream) -> void:
 	var sfx := AudioStreamPlayer.new()

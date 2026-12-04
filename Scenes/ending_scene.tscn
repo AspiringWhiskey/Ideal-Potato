@@ -11,25 +11,39 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_oeuyo")
 
-[node name="Label" type="Label" parent="." unique_id=1040545226]
-layout_mode = 0
-offset_left = 196.0
-offset_top = 133.0
-offset_right = 995.0
-offset_bottom = 228.0
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1040545227]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -420.0
+offset_top = -180.0
+offset_right = 420.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 28
+alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1040545226]
+layout_mode = 2
 theme_override_font_sizes/font_size = 69
-text = "MORE LEVELS TO COME!"
+text = "YOU ESCAPED!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Button" type="Button" parent="." unique_id=2084192647]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 0.19000001
-anchor_bottom = 0.162
-offset_left = 301.0
-offset_top = 306.0
-offset_right = 693.12
-offset_bottom = 474.024
-theme_override_font_sizes/font_size = 67
+[node name="RateLabel" type="Label" parent="VBoxContainer" unique_id=1040545228]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Thanks for playing! If you enjoyed the game,
+please rate it 5 stars!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=2084192647]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 54
 text = "MAIN MENU"
