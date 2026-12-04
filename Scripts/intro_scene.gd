@@ -64,7 +64,7 @@ func _on_next_pressed() -> void:
 		return
 		
 	if current_slide >= 1:
-		GameManager.play_sfx(DRAMATIC_NEXT_SFX, -6.0)
+		GameManager.play_sfx(DRAMATIC_NEXT_SFX, -18.0)
 	else:
 		GameManager.play_sfx(BUTTON_SFX, -12.0)
 
