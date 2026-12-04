@@ -1,7 +1,17 @@
-# IDEAL POTATO
+# Ideal Potato (Mr. Potatoe)
 
-## Game details here
+A game made for Hack Club Haven / Harvest (theme: Bounce Back!).
 
-## More game details
+Mr Potatoe gets dug up by Farmer Joe and taken to a chip factory (he thought it was a computer chip factory). After seeing his friends turned into food, he bounces out and has to escape back to the wild. Since potatoes dont have legs, you can only move left and right while youre in the air.
 
-Created by people
+## Controls
+- Up arrow: jump / bounce
+- Left / Right arrows: move in midair (also skips/advances intro slides)
+- Mouse: click buttons
+
+## Made by
+- Nathaniel
+- Daniel
+- Jakob
+
+Built with Godot.
