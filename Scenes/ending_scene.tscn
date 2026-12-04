@@ -30,7 +30,7 @@ alignment = 1
 [node name="Label" type="Label" parent="VBoxContainer" unique_id=1040545226]
 layout_mode = 2
 theme_override_font_sizes/font_size = 69
-text = "YOU ESCAPED!"
+text = "YOU BOUNCED BACK!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
