@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bij76ls4gsumb"
+path="res://.godot/imported/boing sound.mp3-e8c56253ce4044d0ded7187f53178e32.mp3str"
+
+[deps]
+
+source_file="res://Assets/boing sound.mp3"
+dest_files=["res://.godot/imported/boing sound.mp3-e8c56253ce4044d0ded7187f53178e32.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

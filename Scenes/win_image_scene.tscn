@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://cwinimgpotato01"]
+[gd_scene format=3 uid="uid://dq0hnxr2fhm3m"]
 
 [ext_resource type="Script" path="res://Scripts/win_image_scene.gd" id="1_winsc"]
 [ext_resource type="Texture2D" uid="uid://cyd58gaf4usdi" path="res://Assets/finished game.png" id="2_winimg"]

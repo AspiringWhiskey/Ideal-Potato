@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://c5lvl5potato05"]
+[gd_scene format=3 uid="uid://byoufbpi5rs21"]
 
 [ext_resource type="PackedScene" uid="uid://h6fpwulqlpuc" path="res://Scenes/background.tscn" id="1_bg"]
 [ext_resource type="Texture2D" uid="uid://dimv7g47ke3dn" path="res://Assets/grass and dirt.png" id="2_tiles"]
@@ -8,8 +8,8 @@
 [ext_resource type="PackedScene" uid="uid://bjdcave5newc7" path="res://Scenes/flagpole.tscn" id="6_flag"]
 [ext_resource type="PackedScene" uid="uid://blsukelme17cc" path="res://Scenes/hearts_hud.tscn" id="7_hearts"]
 [ext_resource type="PackedScene" uid="uid://bjgftbahkbyhh" path="res://Scenes/normal_spike.tscn" id="8_nspike"]
-[ext_resource type="PackedScene" uid="uid://cvv41l2fsmvhw" path="res://Scenes/small_spike.tscn" id="10_sspike"]
 [ext_resource type="PackedScene" uid="uid://cd5ec0pavsmd4" path="res://Scenes/wide_spike.tscn" id="9_wspike"]
+[ext_resource type="PackedScene" uid="uid://cvv41l2fsmvhw" path="res://Scenes/small_spike.tscn" id="10_sspike"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_q4l8i"]
 texture = ExtResource("2_tiles")
@@ -34,7 +34,7 @@ position = Vector2(309, 356)
 position = Vector2(-6, -143)
 tile_set = SubResource("TileSet_hvo30")
 format = 2
-layer_0/tile_data = PackedInt32Array(-262146, 0, 1, -327651, 0, 1, -196610, 0, 1, -262115, 0, 1, -131074, 0, 1, -196591, 0, 0, -196590, 0, 0, -196588, 0, 0, -196587, 0, 0, -196586, 0, 0, -196585, 0, 0, -196584, 0, 0, -196583, 0, 0, -196582, 0, 0, -196581, 0, 0, -196580, 0, 0, -196579, 0, 1, -65538, 0, 1, -131062, 0, 0, -131061, 0, 0, -131057, 0, 0, -131056, 0, 0, -131055, 0, 1, -131054, 0, 1, -131052, 0, 1, -131051, 0, 1, -131050, 0, 1, -131049, 0, 1, -131048, 0, 1, -131047, 0, 1, -131046, 0, 1, -131045, 0, 1, -131044, 0, 1, -131043, 0, 1, -2, 0, 1, -65529, 0, 0, -65528, 0, 0, -65527, 0, 0, -65526, 0, 1, -65525, 0, 1, -65523, 0, 0, -65522, 0, 0, -65521, 0, 1, -65520, 0, 1, -65507, 0, 1, 65534, 0, 1, 0, 0, 0, 1, 0, 0, 2, 0, 0, 3, 0, 0, 5, 0, 0, 6, 0, 0, 7, 0, 1, 8, 0, 1, 9, 0, 1, 13, 0, 1, 14, 0, 1, 29, 0, 1, 131070, 0, 1, 131071, 0, 1, 65536, 0, 1, 65537, 0, 1, 65538, 0, 1, 65539, 0, 1, 65541, 0, 1, 65542, 0, 1, 65543, 0, 1, 65565, 0, 1)
+layer_0/tile_data = PackedInt32Array(-262146, 0, 1, -327651, 0, 1, -196610, 0, 1, -262115, 0, 1, -131074, 0, 1, -196591, 0, 0, -196590, 0, 0, -196587, 0, 0, -196586, 0, 0, -196585, 0, 0, -196584, 0, 0, -196583, 0, 0, -196582, 0, 0, -196581, 0, 0, -196580, 0, 0, -196579, 0, 1, -65538, 0, 1, -131062, 0, 0, -131057, 0, 0, -131056, 0, 0, -131055, 0, 1, -131054, 0, 1, -131051, 0, 1, -131050, 0, 1, -131049, 0, 1, -131048, 0, 1, -131047, 0, 1, -131046, 0, 1, -131045, 0, 1, -131044, 0, 1, -131043, 0, 1, -2, 0, 1, -65529, 0, 0, -65528, 0, 0, -65527, 0, 0, -65526, 0, 1, -65523, 0, 0, -65522, 0, 0, -65521, 0, 1, -65520, 0, 1, -65507, 0, 1, 65534, 0, 1, 0, 0, 0, 1, 0, 0, 2, 0, 0, 3, 0, 0, 5, 0, 0, 6, 0, 0, 7, 0, 1, 8, 0, 1, 9, 0, 1, 13, 0, 1, 14, 0, 1, 29, 0, 1, 131070, 0, 1, 131071, 0, 1, 65536, 0, 1, 65537, 0, 1, 65538, 0, 1, 65539, 0, 1, 65541, 0, 1, 65542, 0, 1, 65543, 0, 1, 65565, 0, 1, 65535, 0, 0, -393187, 0, 0, -327682, 0, 0)
 
 [node name="Potato" parent="." unique_id=1410836286 instance=ExtResource("3_potato")]
 position = Vector2(154, -29)
@@ -45,14 +45,19 @@ position = Vector2(154, -29)
 
 [node name="Coin" parent="Coins" unique_id=1900000001 instance=ExtResource("5_coin")]
 position = Vector2(1434, -34)
+
 [node name="Coin2" parent="Coins" unique_id=1900000002 instance=ExtResource("5_coin")]
 position = Vector2(3354, -674)
+
 [node name="Coin3" parent="Coins" unique_id=1900000003 instance=ExtResource("5_coin")]
 position = Vector2(4634, -354)
+
 [node name="Coin4" parent="Coins" unique_id=1900000004 instance=ExtResource("5_coin")]
 position = Vector2(5594, -994)
+
 [node name="Coin5" parent="Coins" unique_id=1900000005 instance=ExtResource("5_coin")]
 position = Vector2(7194, -994)
+
 [node name="Coin6" parent="Coins" unique_id=1900000006 instance=ExtResource("5_coin")]
 position = Vector2(7834, -994)
 
@@ -66,7 +71,9 @@ next_level = "res://Scenes/level_06.tscn"
 
 [node name="SmallSpike" parent="." unique_id=1800000001 instance=ExtResource("10_sspike")]
 position = Vector2(2394, -234)
+
 [node name="NormalSpike2" parent="." unique_id=1800000002 instance=ExtResource("8_nspike")]
 position = Vector2(6874, -874)
+
 [node name="WideSpike3" parent="." unique_id=1800000003 instance=ExtResource("9_wspike")]
 position = Vector2(7834, -874)

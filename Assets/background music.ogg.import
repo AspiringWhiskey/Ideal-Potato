@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cx4kvouaeepp4"
+path="res://.godot/imported/background music.ogg-7e4904e7298b29d59fbb0641bfd256e3.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/background music.ogg"
+dest_files=["res://.godot/imported/background music.ogg-7e4904e7298b29d59fbb0641bfd256e3.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

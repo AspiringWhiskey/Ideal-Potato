@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://tg3gu1sx0qnp"
+path="res://.godot/imported/early scene background music.mp3-b4d44cf03181f565c2e164a50f70cf8a.mp3str"
+
+[deps]
+
+source_file="res://Assets/early scene background music.mp3"
+dest_files=["res://.godot/imported/early scene background music.mp3-b4d44cf03181f565c2e164a50f70cf8a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

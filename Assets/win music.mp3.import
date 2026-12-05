@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://6l1cqem3qpc"
+path="res://.godot/imported/win music.mp3-7f7d5f2e159cd4304176febfb0945b63.mp3str"
+
+[deps]
+
+source_file="res://Assets/win music.mp3"
+dest_files=["res://.godot/imported/win music.mp3-7f7d5f2e159cd4304176febfb0945b63.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
